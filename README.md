@@ -1,0 +1,1 @@
+# smart-junior-zeka-seruvenim-1-3-ve-4-siniflar
